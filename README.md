@@ -23,8 +23,6 @@ Read this whole message before you do anything. It holds everything you need: my
 - **Vault folder (new, empty):** <<C:\Users\...\Documents\GAME NAME>>
 - **Tool for 2D art:** <<for example ForgeGUI, or "none">>
 - **Tool for 3D models:** <<for example Ropilot, Blender, or "none">>
-- **More than one Claude account will work on it:** <<yes / no>>
-- **Never touch these other projects (places and vaults):** Raccoon Raid (73233764989616), Planet Wars (128822058528394), Turrets! (94405236075401) <<ADD OR REMOVE>>
 
 If a blank above is still empty and it matters, ask me. Don't guess the place, the placeId or the folder.
 
